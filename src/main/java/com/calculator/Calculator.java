@@ -1,4 +1,4 @@
-
+// Testing automatic Jenkins build
 package com.calculator;
 
 public class Calculator {
